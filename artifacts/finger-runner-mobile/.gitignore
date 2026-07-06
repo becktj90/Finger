@@ -18,6 +18,7 @@ android/
 *.p12
 *.key
 *.mobileprovision
+google-service-account*.json
 
 # Metro
 .metro-health-check*
